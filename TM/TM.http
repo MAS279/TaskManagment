@@ -1,0 +1,6 @@
+@TM_HostAddress = http://localhost:5001
+
+GET {{TM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
